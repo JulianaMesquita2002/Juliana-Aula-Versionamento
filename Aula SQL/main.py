@@ -1,0 +1,3 @@
+from app import iniciar_gerenciador_de_tarefas
+
+iniciar_gerenciador_de_tarefas()

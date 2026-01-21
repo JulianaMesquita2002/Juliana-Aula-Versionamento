@@ -1,0 +1,29 @@
+Desafio 1: O radar de velocidade 
+
+Cenário: Você está programando um radar. A velocidade máxima é 80km/h. Se passar disso, o 
+motorista é multado. A multa custa R$ 5,00 por cada km acima do limite. 
+● Lógica: Ler velocidade -> Verificar se > 80 -> Se sim, calcular (velocidade - 80) * 5. 
+● Conceito chave: Operadores aritméticos e relacionais
+
+
+
+INICIO
+
+Inteiro: Radar_de_velocidade = 80 KM
+Inteiro:Velocidade_Automovel
+FLOAT: Valor da multa R$5,00 km acima do limite
+FLOAT: Valor_Total_Multa
+
+ESCREVA "Radar de velocidade"
+ESCREVA "Velocidade máxima é 80km/h"
+LEIA Velocidade_automovel
+90 Km
+
+SE Velocidade_automovel > 80km/h ENTÃO
+Valor_Total_Multa = (10 * R$5,00)
+Valor_Total_Multa = R$ 50,00
+
+ESCREVA "VOCÊ FOI MULTADO"
+
+FIM_SE
+FIM
